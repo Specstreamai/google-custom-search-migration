@@ -78,7 +78,7 @@ Each call returns up to 10 results for $0.001. The same key also opens the rest 
 
 ## Benchmarks
 
-SpecStream is first on 15 public benchmarks, each run on its full official set. Scores, methods and every competitor's published figure are on [specstream.ai/benchmarks](https://specstream.ai/benchmarks). Raw predictions and grader outputs are on [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/benchmark-results).
+SpecStream's scores on public benchmarks, each run on its full official set, beside the next best published figure. Scores, methods and every competitor's published figure are on [specstream.ai/benchmarks](https://specstream.ai/benchmarks). Raw predictions and grader outputs are on [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/benchmark-results).
 
 | # | Benchmark | What it tests | SpecStream | Next best published |
 | --- | --- | --- | --- | --- |
@@ -104,6 +104,9 @@ Also first on scrapingbench: 40 of 40 tasks done, next best 38.
 
 * Migration guide: https://specstream.ai/migrate/google-custom-search
 * Paste your code, get it migrated: https://specstream.ai/tools/google-cse-migrator
+* Find every call in a codebase: `pip install google-cse-migrator` then `google-cse-migrator .` ([PyPI](https://pypi.org/project/google-cse-migrator/)), or `npx @specstream/google-cse-migrator .` ([npm](https://www.npmjs.com/package/@specstream/google-cse-migrator))
+* What each search reply costs your model in tokens: [specstream.ai/tools/token-tax-calculator](https://specstream.ai/tools/token-tax-calculator)
+* $49 once for 80,000 fast searches that never expire: [specstream.ai/deals](https://specstream.ai/deals)
 * Benchmarks: https://specstream.ai/benchmarks
 * Raw benchmark results: https://huggingface.co/datasets/SpecStreamAI/benchmark-results
 * Starter plan checkout: https://specstream.ai/v1/billing/credit-plans/checkout?plan=starter
