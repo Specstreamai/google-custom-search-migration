@@ -106,11 +106,15 @@ Also first on scrapingbench: 40 of 40 tasks done, next best 38.
 * Paste your code, get it migrated: https://specstream.ai/tools/google-cse-migrator
 * Find every call in a codebase: `pip install google-cse-migrator` then `google-cse-migrator .` ([PyPI](https://pypi.org/project/google-cse-migrator/)), or `npx @specstream/google-cse-migrator .` ([npm](https://www.npmjs.com/package/@specstream/google-cse-migrator))
 * What each search reply costs your model in tokens: [specstream.ai/tools/token-tax-calculator](https://specstream.ai/tools/token-tax-calculator)
-* $49 once for 80,000 fast searches that never expire: [specstream.ai/deals](https://specstream.ai/deals)
+* $49 once for 80,000 fast searches that never expire: [specstream.ai/deals](https://specstream.ai/deals#packs)
 * Benchmarks: https://specstream.ai/benchmarks
 * Raw benchmark results: https://huggingface.co/datasets/SpecStreamAI/benchmark-results
 * Starter plan checkout: https://specstream.ai/v1/billing/credit-plans/checkout?plan=starter
 * Full API reference for agents: https://specstream.ai/agents.md
+* Before a new list, look for a ready one: [Dataset Finder](https://specstream.ai/tools/dataset-finder), also as a [Hugging Face Space](https://huggingface.co/spaces/SpecStreamAI/global-b2b-dataset-finder) and as `find_ready_list` on the [MCP server](https://specstream.ai/docs/mcp)
+* GitHub Marketplace actions: [DORA Subprocessor Check](https://github.com/marketplace/actions/specstream-dora-subprocessor-check) and [Backlink and Authority Check](https://github.com/marketplace/actions/specstream-backlink-and-authority-check)
+* Open data on Zenodo: [SaaS AI subprocessors](https://doi.org/10.5281/zenodo.24808877), [US chain store locations](https://doi.org/10.5281/zenodo.24808908), [industrial manufacturers and B2B suppliers](https://doi.org/10.5281/zenodo.24808956), [US federal expiring contracts with EU and UK tenders](https://doi.org/10.5281/zenodo.24808928)
+* Machine readable catalog for agents: https://specstream.ai/.well-known/ai-catalog.json
 
 ## License
 
